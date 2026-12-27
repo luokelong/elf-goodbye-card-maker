@@ -1,3 +1,4 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
 # Elf Goodbye Card Maker
 
 Create charming, print-ready Christmas Eve farewell letters and holiday greeting cards from your family Elf in seconds—right in your browser with no design software required. **Elf Goodbye Card Maker** lets you choose between a full-page keepsake letter, two exact 5×7-inch flat cards per sheet, or a 2-page half-fold greeting card, personalize your message with one-click presets or custom wording, switch between four illustrated vector themes, and export a 100% vector PDF built for razor-sharp home or print-shop results.
